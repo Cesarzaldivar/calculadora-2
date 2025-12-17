@@ -1,0 +1,11 @@
+ .card{
+    background: linear-gradient(to right bottom, #000000, #FFD700, #40E0D0);
+ }
+
+ button{
+    transition: transform 0.3 ease;
+ }
+
+ button:active{
+    transform: scale(1.2);
+ }
